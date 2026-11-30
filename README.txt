@@ -2,7 +2,6 @@
 Purpose: Build a working GUI scheduling desktop application that connects with a database in real time.
          This is a 3-view application with a login prompt only displayed at startup. The 3 views can be easily accessed by their
          respective buttons on each of the other views.
-Author: Logan
 Version: 1.0
 Date: May 20, 2021
 
